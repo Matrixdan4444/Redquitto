@@ -1,19 +1,21 @@
+<img src="docs/images/icon.png" width="80" alt="Redquitto app icon">
+
 # Redquitto
 
-Красная кнопка закрытия завершает приложение. Redquitto работает в фоне без значка в Dock и строке меню. Требуется Mac с Apple Silicon и macOS 13 или новее.
+[По-русски](README.ru.md)
 
-## Установка
+Redquitto quits an app when you click the red button on its last window. It runs in the background without a Dock or menu bar icon.
 
-1. Скачайте [Redquitto-macOS-arm64.zip](https://github.com/Matrixdan4444/Redquitto/releases/latest/download/Redquitto-macOS-arm64.zip), распакуйте и перенесите Redquitto в «Программы».
-2. Откройте Redquitto и разрешите ему доступ в «Конфиденциальность и безопасность» → «Универсальный доступ».
-3. Включите «Запускать при входе в систему», если нужен автозапуск, и закройте окно настроек.
+<img src="docs/images/settings-en.png" width="534" alt="Redquitto settings in English">
 
-Сборка подписана ad hoc и не нотаризована Apple. При первом запуске macOS может запросить разрешение в разделе «Конфиденциальность и безопасность». [Справка Apple](https://support.apple.com/ru-ru/102445)
+## Install
 
-По умолчанию Redquitto завершает приложение после закрытия последнего окна. В настройках можно выбрать завершение после любого окна и добавить исключения. Чтобы открыть настройки, дважды нажмите Redquitto в Finder.
+1. [Download Redquitto](https://github.com/Matrixdan4444/Redquitto/releases/latest/download/Redquitto-macOS-arm64.zip), unzip it, and move it to Applications. Requires Apple Silicon and macOS 13 or later.
+2. Open Redquitto and allow it under **System Settings → Privacy & Security → Accessibility**.
+3. Turn on **Open at login** if you want it to start automatically, then close Settings.
 
-## Сборка
+The download is signed ad hoc. If macOS blocks the first launch, see [Apple’s instructions](https://support.apple.com/en-us/102445).
 
-Запустите `./Scripts/build.sh` на Mac с инструментами разработчика Apple. Сборка появится в `dist/`.
+Double-click Redquitto in Finder to reopen Settings. You can add exceptions or switch to quitting on any window close.
 
-[Лицензия MIT](LICENSE). Вдохновлено [RedQuits](https://www.carsten-mielke.com/redquits.html).
+Build from source with `./Scripts/build.sh`. [MIT license](LICENSE). Inspired by [RedQuits](https://www.carsten-mielke.com/redquits.html).
