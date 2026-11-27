@@ -1,0 +1,16 @@
+"SettingsTitle" = "Redquitto Settings";
+"Enabled" = "Enable Redquitto";
+"LastWindowOnly" = "Only quit after the last window closes";
+"LastWindowHint" = "The red button quits the app when its last window closes.";
+"AnyWindowHint" = "The red button quits the app when any of its windows closes.";
+"LaunchAtLogin" = "Open at login";
+"ReviewLoginItems" = "Review Login Items in System Settings";
+"Exceptions" = "Exceptions";
+"NoExceptions" = "Drop an app here to keep its normal close behavior";
+"AddException" = "Add an app";
+"RemoveException" = "Remove selected apps";
+"ChooseException" = "Choose which apps should keep their normal close behavior.";
+"AccessibilityRequired" = "Accessibility access required";
+"AccessibilityHint" = "Allow Redquitto under Privacy & Security → Accessibility to detect the red close button in other apps.";
+"OpenSystemSettings" = "Open System Settings";
+"LoginError" = "Couldn’t change the login item";
